@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>DentCare Belgrade – News and Offers</title>
+        <link>https://straleeee98.github.io/DentCare/index.html</link>
+        <description>News, treatments and special offers from the DentCare dental clinic in Belgrade.</description>
+        <language>en</language>
+        <lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0100</lastBuildDate>
+        <atom:link href="https://straleeee98.github.io/DentCare/rss.xml" rel="self" type="application/rss+xml"/>
+
+        <item>
+            <title>Save 30% on your first dental checkup</title>
+            <link>https://straleeee98.github.io/DentCare/index.html#pricing</link>
+            <guid isPermaLink="false">dentcare-first-visit-discount</guid>
+            <pubDate>Fri, 04 Dec 2026 10:00:00 +0100</pubDate>
+            <description>New patients get a 30% discount on their first visit. Use the price calculator to see your final cost.</description>
+        </item>
+        <item>
+            <title>Book your appointment online</title>
+            <link>https://straleeee98.github.io/DentCare/index.html#appointment</link>
+            <guid isPermaLink="false">dentcare-online-booking</guid>
+            <pubDate>Tue, 01 Dec 2026 10:00:00 +0100</pubDate>
+            <description>Choose a treatment and the dentist who performs it, then pick a date and time within our working hours.</description>
+        </item>
+        <item>
+            <title>Teeth whitening and cosmetic treatments</title>
+            <link>https://straleeee98.github.io/DentCare/index.html#services</link>
+            <guid isPermaLink="false">dentcare-cosmetic-treatments</guid>
+            <pubDate>Fri, 27 Nov 2026 10:00:00 +0100</pubDate>
+            <description>Professional whitening and cosmetic dentistry for a brighter, more even smile.</description>
+        </item>
+    </channel>
+</rss>

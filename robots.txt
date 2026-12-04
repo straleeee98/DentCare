@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap:https://straleeee98.github.io/DentCare/sitemap.xml
