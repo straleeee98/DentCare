@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>DentCare Belgrade – Dental Clinic | Implants, Whitening, Online Booking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DentCare is a modern dental clinic in Belgrade. Browse treatments and prices, calculate the cost of your visit and book an appointment online.">
+    <meta name="keywords" content="dental clinic, dentist Belgrade, dental implants, teeth whitening, root canal, online appointment">
+    <meta name="author" content="Strahinja Obradović">
+    <meta name="robots" content="index, follow">
+    <link rel="alternate" type="application/rss+xml" title="DentCare RSS" href="rss.xml">
+    <link rel="sitemap" type="application/xml" href="sitemap.xml">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="DentCare Belgrade – Modern Dental Clinic">
+    <meta property="og:description" content="Treatments, prices and online booking for your next dental visit.">
+    <meta property="og:image" content="img/about.jpg">
+
+    <link href="img/favicon.ico" rel="icon">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Topbar -->
+    <div class="container-fluid bg-light ps-5 pe-0 d-none d-lg-block">
+        <div class="row gx-0">
+            <div class="col-md-6 text-center text-lg-start mb-2 mb-lg-0">
+                <div class="d-inline-flex align-items-center">
+                    <small class="py-2"><i class="far fa-clock text-primary me-2"></i>Mon – Fri: 08:00 – 20:00 · Sat: 09:00 – 14:00 · Sun: closed</small>
+                </div>
+            </div>
+            <div class="col-md-6 text-center text-lg-end">
+                <div class="position-relative d-inline-flex align-items-center bg-primary text-white top-shape px-5">
+                    <div class="me-3 pe-3 border-end py-2">
+                        <p class="m-0"><i class="fa fa-envelope-open me-2"></i>info@dentcare.rs</p>
+                    </div>
+                    <div class="py-2">
+                        <p class="m-0"><i class="fa fa-phone-alt me-2"></i>+381 11 123 4567</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0">
+            <a href="#home" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+                <h2 class="m-0 text-primary"><i class="fa fa-tooth me-3"></i>DentCare</h2>
+            </a>
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0" id="main-nav">
+                    <a href="#home" class="nav-item nav-link">Home</a>
+                    <a href="#about" class="nav-item nav-link">About</a>
+                    <a href="#services" class="nav-item nav-link">Services</a>
+                    <a href="#pricing" class="nav-item nav-link">Pricing</a>
+                    <a href="#team" class="nav-item nav-link">Team</a>
+                    <a href="#appointment" class="nav-item nav-link">Appointment</a>
+                    <a href="#contact" class="nav-item nav-link">Contact</a>
+                    <a href="author.html" class="nav-item nav-link">Author</a>
+                    <a href="projekat.zip" class="nav-item nav-link" download>ZIP</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Carousel -->
+        <div class="container-fluid p-0" id="home">
+            <div id="header-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img class="w-100" src="img/carousel-1.jpg" alt="Dentist examining a patient at DentCare clinic">
+                        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                            <div class="p-3" style="max-width: 900px;">
+                                <p class="h5 text-white text-uppercase mb-3">Keep Your Teeth Healthy</p>
+                                <h1 class="display-1 text-white mb-md-4">Take The Best Quality Dental Treatment</h1>
+                                <a href="#appointment" class="btn btn-primary py-md-3 px-md-5 me-3">Book Appointment</a>
+                                <a href="#services" class="btn btn-secondary py-md-3 px-md-5">Our Treatments</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img class="w-100" src="img/carousel-2.jpg" alt="Smiling patient after a dental treatment">
+                        <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                            <div class="p-3" style="max-width: 900px;">
+                                <p class="h5 text-white text-uppercase mb-3">Your Smile Is Our Priority</p>
+                                <p class="display-1 text-white mb-md-4 fw-bold">Get Premium Care From Expert Doctors</p>
+                                <a href="#appointment" class="btn btn-primary py-md-3 px-md-5 me-3">Book Appointment</a>
+                                <a href="#team" class="btn btn-secondary py-md-3 px-md-5">Meet The Team</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#header-carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Banner -->
+        <section class="container-fluid banner mb-5" aria-label="Opening hours and contact">
+            <div class="container">
+                <div class="row gx-0">
+                    <div class="col-lg-4">
+                        <div class="bg-primary d-flex flex-column p-5" style="min-height: 300px;">
+                            <h2 class="h3 text-white mb-3">Opening Hours</h2>
+                            <div class="d-flex justify-content-between text-white mb-3">
+                                <h3 class="h6 text-white mb-0">Mon – Fri</h3>
+                                <p class="mb-0">08:00 – 20:00</p>
+                            </div>
+                            <div class="d-flex justify-content-between text-white mb-3">
+                                <h3 class="h6 text-white mb-0">Saturday</h3>
+                                <p class="mb-0">09:00 – 14:00</p>
+                            </div>
+                            <div class="d-flex justify-content-between text-white mb-3">
+                                <h3 class="h6 text-white mb-0">Sunday</h3>
+                                <p class="mb-0">Closed</p>
+                            </div>
+                            <a class="btn btn-light mt-auto" href="#appointment">Book Online</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-dark d-flex flex-column p-5" style="min-height: 300px;">
+                            <h2 class="h3 text-white mb-3">Know The Cost</h2>
+                            <p class="text-white">Use our price calculator to see what your visit will cost, including the 30% discount for first-time patients.</p>
+                            <a class="btn btn-light mt-auto" href="#pricing">Open Calculator</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-secondary d-flex flex-column p-5" style="min-height: 300px;">
+                            <h2 class="h3 text-white mb-3">Emergency Care</h2>
+                            <p class="text-white">Severe toothache or a broken tooth? Call us during working hours and we will find a slot for you the same day.</p>
+                            <p class="h2 text-white mb-0 mt-auto">+381 11 123 4567</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="container-fluid py-5" id="about">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-7">
+                        <div class="section-title mb-4">
+                            <h2 class="position-relative d-inline-block text-primary text-uppercase h5">About Us</h2>
+                            <p class="display-5 mb-0 fw-bold">A Dental Clinic Built Around Your Comfort</p>
+                        </div>
+                        <h3 class="h4 text-body fst-italic mb-4">At DentCare we believe a healthy smile is the foundation of overall well-being. Our clinic uses modern equipment so that every treatment is precise, efficient and comfortable.</h3>
+                        <p class="mb-4">Whether you need a routine check-up, professional whitening or restorative surgery, our team will guide you through every step. We focus on education and long-term oral health, not only on quick fixes.</p>
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <p class="h5 mb-3"><i class="fa fa-check-circle text-primary me-3"></i>Modern Equipment</p>
+                                <p class="h5 mb-3"><i class="fa fa-check-circle text-primary me-3"></i>Experienced Team</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="h5 mb-3"><i class="fa fa-check-circle text-primary me-3"></i>Same-Day Emergency Care</p>
+                                <p class="h5 mb-3"><i class="fa fa-check-circle text-primary me-3"></i>Transparent Prices</p>
+                            </div>
+                        </div>
+                        <a href="#appointment" class="btn btn-primary py-3 px-5 mt-4">Make Appointment</a>
+                    </div>
+                    <div class="col-lg-5" style="min-height: 400px;">
+                        <div class="position-relative h-100">
+                            <img class="position-absolute w-100 h-100 rounded" src="img/about.jpg" alt="Interior of the DentCare treatment room" style="object-fit: cover;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services (generated by main.js) -->
+        <section class="container-fluid py-5" id="services">
+            <div class="container">
+                <div class="section-title mb-4">
+                    <h2 class="position-relative d-inline-block text-primary text-uppercase h5">Our Services</h2>
+                    <p class="display-5 mb-0 fw-bold">Treatments For Every Smile</p>
+                </div>
+                <div class="row g-3 align-items-center mb-4">
+                    <div class="col-lg-8">
+                        <div class="d-flex flex-wrap gap-2" id="service-filters" role="group" aria-label="Filter treatments by category"></div>
+                    </div>
+                    <div class="col-lg-4">
+                        <input type="search" id="service-search" class="form-control" placeholder="Search treatments..." aria-label="Search treatments">
+                    </div>
+                </div>
+                <div class="row g-4" id="services-grid"></div>
+            </div>
+        </section>
+
+        <!-- Offer -->
+        <section class="container-fluid bg-offer my-5 py-5" aria-label="First visit offer">
+            <div class="container py-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7">
+                        <div class="offer-text text-center rounded p-5">
+                            <h2 class="display-5 text-white">Save 30% On Your First Dental Checkup</h2>
+                            <p class="text-white mb-4">New patients receive a 30% discount on their first visit. Tick the discount in the calculator below to see your final price, then book the visit online.</p>
+                            <a href="#appointment" class="btn btn-dark py-3 px-5 me-3">Book Now</a>
+                            <a href="#pricing" class="btn btn-light py-3 px-5">See Prices</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing (generated by main.js) -->
+        <section class="container-fluid py-5" id="pricing">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-8">
+                        <div class="section-title mb-4">
+                            <h2 class="position-relative d-inline-block text-primary text-uppercase h5">Pricing Plan</h2>
+                            <p class="display-5 mb-0 fw-bold">Fair Prices For Dental Treatment</p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <label for="price-sort" class="mb-0">Sort by:</label>
+                            <select id="price-sort" class="form-select w-auto">
+                                <option value="default">Default</option>
+                                <option value="asc">Price: low to high</option>
+                                <option value="desc">Price: high to low</option>
+                                <option value="name">Name: A–Z</option>
+                            </select>
+                        </div>
+                        <div class="row g-4" id="price-grid"></div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-light rounded p-4">
+                            <h3 class="h4 mb-3">Price Calculator</h3>
+                            <div id="calc-list" class="mb-3"></div>
+                            <div class="form-check mb-3 border-top pt-3">
+                                <input class="form-check-input" type="checkbox" id="calc-discount">
+                                <label class="form-check-label" for="calc-discount">I am a first-time patient (−30%)</label>
+                            </div>
+                            <p class="mb-1">Saving: <strong id="calc-saving">€0</strong></p>
+                            <p class="h3 text-primary mb-0">Total: <span id="calc-total">€0</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials (generated by main.js) -->
+        <section class="container-fluid bg-primary bg-testimonial py-5 my-5" id="testimonials">
+            <div class="container py-5">
+                <h2 class="text-white text-center mb-5">What Our Patients Say</h2>
+                <div class="row g-4 justify-content-center" id="testimonial-grid"></div>
+            </div>
+        </section>
+
+        <!-- Team (generated by main.js) -->
+        <section class="container-fluid py-5" id="team">
+            <div class="container">
+                <div class="section-title mb-5">
+                    <h2 class="position-relative d-inline-block text-primary text-uppercase h5">Our Dentists</h2>
+                    <p class="display-5 mb-0 fw-bold">Meet Our Certified &amp; Experienced Team</p>
+                </div>
+                <div class="row g-5" id="team-grid"></div>
+            </div>
+        </section>
+
+        <!-- Appointment -->
+        <section class="container-fluid bg-primary bg-appointment my-5" id="appointment">
+            <div class="container">
+                <div class="row gx-5">
+                    <div class="col-lg-5 py-5">
+                        <div class="py-5">
+                            <h2 class="display-5 text-white mb-4">Book Your Visit Online</h2>
+                            <p class="text-white mb-4">Choose a treatment and the dentist who performs it, pick a date and time within our working hours, and we will confirm your appointment.</p>
+                            <div id="appointments-wrap" class="d-none">
+                                <h3 class="h5 text-white">Your requested appointments</h3>
+                                <ul class="list-group" id="appointment-list"></ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="appointment-form h-100 d-flex flex-column justify-content-center p-5">
+                            <h3 class="text-white mb-4 text-center">Make Appointment</h3>
+                            <div id="appointment-success" class="alert alert-success d-none" role="status"></div>
+                            <form id="appointment-form" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-12 col-sm-6">
+                                        <input type="text" id="app-name" class="form-control bg-light border-0" placeholder="Full name" aria-label="Full name" style="height: 55px;">
+                                        <span class="text-warning fw-bold small d-block" id="err-app-name"></span>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="email" id="app-email" class="form-control bg-light border-0" placeholder="Email" aria-label="Email" style="height: 55px;">
+                                        <span class="text-warning fw-bold small d-block" id="err-app-email"></span>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="tel" id="app-phone" class="form-control bg-light border-0" placeholder="Phone (e.g. 064 123 4567)" aria-label="Phone" style="height: 55px;">
+                                        <span class="text-warning fw-bold small d-block" id="err-app-phone"></span>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <select id="app-service" class="form-select bg-light border-0" aria-label="Treatment" style="height: 55px;"></select>
+                                        <span class="text-warning fw-bold small d-block" id="err-app-service"></span>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <select id="app-doctor" class="form-select bg-light border-0" aria-label="Doctor" style="height: 55px;" disabled></select>
+                                        <span class="text-warning fw-bold small d-block" id="err-app-doctor"></span>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="date" id="app-date" class="form-control bg-light border-0" aria-label="Appointment date" style="height: 55px;">
+                                        <span class="text-warning fw-bold small d-block" id="err-app-date"></span>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="time" id="app-time" class="form-control bg-light border-0" aria-label="Appointment time" step="900" style="height: 55px;">
+                                        <span class="text-warning fw-bold small d-block" id="err-app-time"></span>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <div id="patient-group" class="text-white pt-2">
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="radio" name="patient" id="patient-new" value="New patient">
+                                                <label class="form-check-label" for="patient-new">New patient</label>
+                                            </div>
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="radio" name="patient" id="patient-old" value="Returning patient">
+                                                <label class="form-check-label" for="patient-old">Returning</label>
+                                            </div>
+                                        </div>
+                                        <span class="text-warning fw-bold small d-block" id="err-patient-group"></span>
+                                    </div>
+                                    <div class="col-12">
+                                        <textarea id="app-note" class="form-control bg-light border-0" rows="3" placeholder="Note for the dentist (optional)" aria-label="Note"></textarea>
+                                        <div class="d-flex justify-content-between">
+                                            <span class="text-warning fw-bold small" id="err-app-note"></span>
+                                            <small class="text-white"><span id="note-count">0</span>/200</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check text-white" id="consent-group">
+                                            <input class="form-check-input" type="checkbox" id="app-consent">
+                                            <label class="form-check-label" for="app-consent">I agree that DentCare may contact me about this appointment.</label>
+                                        </div>
+                                        <span class="text-warning fw-bold small d-block" id="err-consent-group"></span>
+                                    </div>
+                                    <div class="col-12">
+                                        <button class="btn btn-dark w-100 py-3" type="submit">Make Appointment</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="container-fluid py-5" id="contact">
+            <div class="container">
+                <div class="section-title mb-5">
+                    <h2 class="position-relative d-inline-block text-primary text-uppercase h5">Contact</h2>
+                    <p class="display-5 mb-0 fw-bold">Visit Or Call Us</p>
+                </div>
+                <div class="row g-5">
+                    <div class="col-lg-4">
+                        <h3 class="h5"><i class="bi bi-geo-alt text-primary me-2"></i>Address</h3>
+                        <p>Knez Mihailova 12, 11000 Belgrade, Serbia</p>
+                        <h3 class="h5"><i class="bi bi-telephone text-primary me-2"></i>Phone</h3>
+                        <p>+381 11 123 4567</p>
+                        <h3 class="h5"><i class="bi bi-envelope-open text-primary me-2"></i>Email</h3>
+                        <p class="mb-0">info@dentcare.rs</p>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="bg-primary p-5 rounded">
+                            <h3 class="text-white mb-3">Dental Health Newsletter</h3>
+                            <p class="text-white">Get oral-care tips and news about our offers, once a month.</p>
+                            <form id="newsletter-form" novalidate>
+                                <div class="input-group">
+                                    <input type="email" id="news-email" class="form-control border-white p-3" placeholder="Your email" aria-label="Newsletter email">
+                                    <button class="btn btn-dark px-4" type="submit">Sign Up</button>
+                                </div>
+                                <span class="text-warning fw-bold small d-block mt-2" id="err-news-email"></span>
+                                <span class="text-white fw-bold small d-block mt-2" id="news-success"></span>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container-fluid bg-dark text-light py-5">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-4 col-md-6">
+                        <h3 class="text-white mb-4">DentCare</h3>
+                        <p>Modern dental care in the heart of Belgrade. Book online, know your costs in advance and leave with a healthy smile.</p>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <h3 class="text-white mb-4">Quick Links</h3>
+                        <div class="d-flex flex-column justify-content-start">
+                            <a class="text-light mb-2" href="#services"><i class="bi bi-arrow-right text-primary me-2"></i>Services</a>
+                            <a class="text-light mb-2" href="#pricing"><i class="bi bi-arrow-right text-primary me-2"></i>Pricing</a>
+                            <a class="text-light mb-2" href="#appointment"><i class="bi bi-arrow-right text-primary me-2"></i>Appointment</a>
+                            <a class="text-light mb-2" href="author.html"><i class="bi bi-arrow-right text-primary me-2"></i>Author</a>
+                            <a class="text-light" href="documentation.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf text-primary me-2"></i>Documentation (PDF)</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <h3 class="text-white mb-4">Get In Touch</h3>
+                        <p class="mb-2"><i class="bi bi-geo-alt text-primary me-2"></i>Knez Mihailova 12, Belgrade</p>
+                        <p class="mb-2"><i class="bi bi-envelope-open text-primary me-2"></i>info@dentcare.rs</p>
+                        <p class="mb-0"><i class="bi bi-telephone text-primary me-2"></i>+381 11 123 4567</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="container-fluid text-light py-4" style="background: #051225;">
+    <div class="container text-center">
+        <p class="mb-2">
+            <a class="text-light me-3" href="sitemap.xml">Sitemap</a>
+            <a class="text-light me-3" href="rss.xml">RSS</a>
+            <a class="text-light" href="robots.txt">robots.txt</a>
+        </p>
+        <p class="mb-0">&copy;DentCare Autor: Strahinja Obradović</p>
+    </div>
+</div>
+    </footer>
+
+    <a href="#home" class="btn btn-lg btn-primary btn-lg-square rounded back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
